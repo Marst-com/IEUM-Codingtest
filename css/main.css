@@ -1,0 +1,159 @@
+.container {
+  width: min(var(--container), calc(100% - 48px));
+  margin-inline: auto;
+}
+
+.header {
+  height: 76px;
+  padding: 0 max(24px, calc((100% - var(--container)) / 2));
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+  background: rgba(255,255,255,.94);
+  position: relative;
+  z-index: 5;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 17px;
+  font-weight: 600;
+  letter-spacing: -.5px;
+}
+
+.brand b {
+  color: var(--primary);
+}
+
+.brand-logo {
+  width: 34px;
+  height: 34px;
+  display: grid;
+  place-items: center;
+  background: var(--primary);
+  color: white;
+  border-radius: 10px;
+  font-weight: 800;
+  font-size: 21px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.nav a,
+.text-link {
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 600;
+  transition: color .2s;
+}
+
+.nav a:hover,
+.text-link:hover {
+  color: var(--primary);
+}
+
+.button {
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 11px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  font-weight: 700;
+  font-size: 14px;
+  border: 1px solid transparent;
+  transition: .2s ease;
+}
+
+.button.primary {
+  color: white;
+  background: var(--primary);
+}
+
+.button.primary:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(83,17,140,.18);
+}
+
+.button.secondary,
+.button-ghost {
+  color: var(--text);
+  background: white;
+  border-color: var(--border);
+}
+
+.button.secondary:hover,
+.button-ghost:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.button.small {
+  min-height: 40px;
+  padding: 0 16px;
+  font-size: 12px;
+}
+
+.eyebrow {
+  color: var(--primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.footer {
+  padding: 28px 0;
+  border-top: 1px solid var(--border);
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.footer p {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.footer-note {
+  text-align: right;
+}
+
+@media (max-width: 700px) {
+  .header {
+    height: 66px;
+    padding-inline: 18px;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .brand {
+    font-size: 14px;
+  }
+
+  .container {
+    width: calc(100% - 36px);
+  }
+
+  .footer-inner {
+    flex-wrap: wrap;
+  }
+
+  .footer-note {
+    display: none;
+  }
+}
