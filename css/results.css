@@ -1,26 +1,266 @@
-/* Phase 1 - Results UI */
 .results-page {
-  max-width: 850px;
+  width: min(760px, calc(100% - 36px));
   margin: auto;
-  padding: 60px 20px;
+  padding: 55px 0 80px;
+}
+
+.results-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.results-heading h1 {
+  font-size: 30px;
+  margin-top: 10px;
+  letter-spacing: -1px;
+}
+
+.results-heading p {
+  color: var(--text-secondary);
+  font-size: 12px;
+  margin-top: 8px;
 }
 
 .result-score {
   text-align: center;
-  padding: 40px;
+  padding: 30px;
+  border: 1px solid #e6d9f2;
+  border-radius: 18px;
   background: var(--primary-soft);
-  border-radius: var(--radius-lg);
 }
 
-.result-score strong {
-  font-size: 58px;
+.result-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--success);
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+.result-status-icon {
+  width: 23px;
+  height: 23px;
+  display: grid;
+  place-items: center;
+  background: #dcf5eb;
+  border-radius: 50%;
+}
+
+.score-label {
+  display: block;
+  color: var(--text-muted);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  font-weight: 800;
+}
+
+.score-number {
   color: var(--primary);
+  font-size: 65px;
+  font-weight: 850;
+  letter-spacing: -3px;
+  margin: 5px 0 14px;
+}
+
+.score-number span {
+  font-size: 19px;
+  letter-spacing: 0;
+}
+
+.score-bar {
+  width: min(400px, 100%);
+  height: 9px;
+  margin: auto;
+  border-radius: 20px;
+  background: #e9dff1;
+  overflow: hidden;
+}
+
+.score-bar div {
+  height: 100%;
+  background: var(--primary);
+  border-radius: inherit;
+}
+
+.score-comparison {
+  width: min(400px, 100%);
+  margin: 12px auto 0;
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--text-secondary);
+}
+
+.score-comparison b {
+  color: var(--text);
+}
+
+.result-profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 23px 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.profile-placeholder {
+  width: 55px;
+  height: 55px;
+  display: grid;
+  place-items: center;
+  background: var(--primary-light);
+  color: var(--primary);
+  border-radius: 50%;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.result-profile > div:last-child > span {
+  font-size: 9px;
+  color: var(--text-muted);
+  letter-spacing: 1px;
+}
+
+.result-profile h2 {
+  font-size: 16px;
+  margin-top: 2px;
+}
+
+.result-profile p {
+  color: var(--text-secondary);
+  font-size: 10px;
+  margin-top: 3px;
+}
+
+.result-detail {
+  padding: 28px 0;
+}
+
+.result-section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.result-section-heading h2 {
+  font-size: 16px;
+}
+
+.result-section-heading span {
+  font-size: 10px;
+  color: var(--text-muted);
 }
 
 .result-category {
+  margin-top: 20px;
+}
+
+.result-category-heading {
   display: flex;
   justify-content: space-between;
-  padding: 17px 0;
-  border-bottom: 1px solid var(--border);
-  font-size: 13px;
+  gap: 10px;
+  font-size: 11px;
+}
+
+.result-category-heading span {
+  color: var(--primary);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.result-track {
+  height: 7px;
+  margin-top: 9px;
+  border-radius: 20px;
+  background: var(--surface);
+  overflow: hidden;
+}
+
+.result-track i {
+  display: block;
+  height: 100%;
+  background: var(--primary);
+  border-radius: inherit;
+}
+
+.result-certificate {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 23px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.result-certificate h2 {
+  font-size: 20px;
+  margin-top: 7px;
+}
+
+.result-certificate p {
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.7;
+  margin-top: 7px;
+}
+
+.certificate-icon {
+  color: var(--primary);
+  font-size: 44px;
+}
+
+.result-actions {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.result-demo-notice {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 10px;
+  margin-top: 22px;
+}
+
+.result-header-label {
+  color: var(--text-muted);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 560px) {
+  .results-page {
+    padding-top: 38px;
+  }
+
+  .result-score {
+    padding: 25px 15px;
+  }
+
+  .score-number {
+    font-size: 55px;
+  }
+
+  .result-certificate {
+    padding: 18px;
+  }
+
+  .result-actions {
+    flex-direction: column;
+  }
+
+  .result-actions .button {
+    width: 100%;
+  }
+
+  .result-header-label {
+    display: none;
+  }
 }
