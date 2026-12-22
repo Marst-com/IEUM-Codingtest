@@ -4,15 +4,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <meta
-    name="description"
-    content="IEUM CodingTest - 코딩 역량을 평가하고 인증하는 IEUM의 자체 코딩 평가 시스템"
-  >
-
   <meta name="theme-color" content="#53118C">
+  <meta name="description" content="IEUM CodingTest - 코딩 역량 평가 및 인증 시스템">
 
-  <title>IEUM CodingTest | 코딩 역량 평가 및 인증</title>
+  <title>IEUM CodingTest</title>
 
   <link rel="stylesheet" href="css/variables.css">
   <link rel="stylesheet" href="css/reset.css">
@@ -23,480 +18,366 @@
 
 <body>
 
-  <!-- Header -->
-  <header class="site-header">
-    <div class="container header-inner">
+<header class="site-header">
+  <div class="landing-container header-inner">
+    <a href="index.html" class="landing-logo">
+      <span>IEUM</span>
+      <strong>CodingTest</strong>
+    </a>
 
-      <a href="index.html" class="logo">
-        <span class="logo-mark">IEUM</span>
-        <span class="logo-text">CodingTest</span>
-      </a>
+    <nav class="landing-nav">
+      <a href="#about">소개</a>
+      <a href="#categories">평가 영역</a>
+      <a href="#exams">시험 안내</a>
+      <a href="#developer">개발자용</a>
+    </nav>
 
-      <nav class="header-nav">
-        <a href="#about">소개</a>
-        <a href="#categories">평가 영역</a>
-        <a href="#exams">시험 안내</a>
-        <a href="#developer">개발자용 시험</a>
-      </nav>
+    <a href="test/" class="landing-button landing-button-primary header-cta">
+      시험 응시하기
+    </a>
+  </div>
+</header>
 
-      <a href="test/" class="button primary header-button">
-        시험 응시하기
-      </a>
+
+<main>
+
+  <!-- Hero -->
+  <section class="hero-section">
+    <div class="landing-container hero-layout">
+
+      <div class="hero-content">
+        <span class="landing-eyebrow">IEUM CODINGTEST</span>
+
+        <h1>
+          당신의 코딩 역량을<br>
+          <span>증명하세요.</span>
+        </h1>
+
+        <p>
+          단순히 코드를 작성하는 것을 넘어,<br>
+          문제를 이해하고 해결하는 능력까지 평가합니다.
+        </p>
+
+        <div class="hero-actions">
+          <a href="test/" class="landing-button landing-button-primary">
+            시험 응시하기 <span>→</span>
+          </a>
+
+          <a href="#about" class="landing-button landing-button-outline">
+            서비스 알아보기
+          </a>
+        </div>
+
+        <div class="hero-caption">
+          <span></span>
+          IEUM 자체 코딩 역량 평가 및 인증 시스템
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="code-window">
+          <div class="code-header">
+            <div class="code-dots">
+              <i></i><i></i><i></i>
+            </div>
+            <span>codingtest.js</span>
+          </div>
+
+          <div class="code-body">
+            <p><span class="code-purple">const</span> developer = {</p>
+            <p class="indent">skill: <span class="code-green">"Coding"</span>,</p>
+            <p class="indent">thinking: <span class="code-green">"Problem Solving"</span>,</p>
+            <p class="indent">challenge: <span class="code-blue">true</span></p>
+            <p>};</p>
+            <br>
+            <p><span class="code-purple">if</span> (developer.challenge) {</p>
+            <p class="indent">startExam();</p>
+            <p>}</p>
+            <br>
+            <p class="code-comment">// Prove your ability.</p>
+          </div>
+        </div>
+
+        <div class="hero-floating-card">
+          <span class="floating-check">✓</span>
+          <div>
+            <strong>Show Your Skills</strong>
+            <small>실력으로 증명하는 코딩 역량</small>
+          </div>
+        </div>
+      </div>
 
     </div>
-  </header>
+  </section>
 
 
-  <main>
+  <!-- About -->
+  <section class="about-section" id="about">
+    <div class="landing-container">
 
-    <!-- Hero -->
-    <section class="hero-section">
-
-      <div class="container hero-container">
-
-        <div class="hero-content">
-
-          <span class="eyebrow">
-            IEUM CODINGTEST
-          </span>
-
-          <h1>
-            당신의 코딩 역량을<br>
-            <span>증명하세요.</span>
-          </h1>
-
-          <p>
-            단순히 코드를 작성하는 것을 넘어,<br>
-            문제를 이해하고 해결하는 능력까지 평가합니다.
-          </p>
-
-          <div class="hero-actions">
-
-            <a href="test/" class="button primary">
-              시험 응시하기 →
-            </a>
-
-            <a href="#about" class="button secondary">
-              서비스 알아보기
-            </a>
-
-          </div>
-
-          <div class="hero-caption">
-            <span class="hero-caption-dot"></span>
-            IEUM 자체 코딩 역량 평가 및 인증 시스템
-          </div>
-
-        </div>
-
-
-        <div class="hero-visual">
-
-          <div class="hero-decoration decoration-one"></div>
-          <div class="hero-decoration decoration-two"></div>
-
-          <div class="code-window">
-
-            <div class="code-window-header">
-              <div class="window-dots">
-                <span></span>
-                <span></span>
-                <span></span>
-              </div>
-
-              <span>codingtest.js</span>
-            </div>
-
-            <div class="code-content">
-              <p><span class="code-purple">const</span> developer = {</p>
-              <p class="indent">skill: <span class="code-green">"Coding"</span>,</p>
-              <p class="indent">thinking: <span class="code-green">"Problem Solving"</span>,</p>
-              <p class="indent">challenge: <span class="code-blue">true</span></p>
-              <p>};</p>
-              <br>
-              <p><span class="code-purple">if</span> (developer.challenge) {</p>
-              <p class="indent">startExam();</p>
-              <p>}</p>
-              <br>
-              <p class="code-comment">// Prove your ability.</p>
-            </div>
-
-          </div>
-
-          <div class="hero-floating-card">
-            <span class="floating-icon">✓</span>
-            <div>
-              <strong>Show Your Skills</strong>
-              <p>실력으로 증명하는 코딩 역량</p>
-            </div>
-          </div>
-
-        </div>
-
+      <div class="landing-section-heading">
+        <span class="landing-eyebrow">ABOUT IEUM CODINGTEST</span>
+        <h2>코딩을 얼마나 잘하는지,<br>직접 확인해 보세요.</h2>
+        <p>
+          IEUM CodingTest는 코딩에 대한 이해도와 실제 문제 해결 능력을
+          종합적으로 평가하는 자체 코딩 역량 평가 시스템입니다.
+        </p>
       </div>
 
-    </section>
+      <div class="about-grid">
+        <article class="about-card">
+          <span class="about-number">01</span>
+          <h3>실제 역량 평가</h3>
+          <p>단순 암기가 아닌 코드 이해, 작성, 분석 및 문제 해결 능력을 평가합니다.</p>
+        </article>
 
+        <article class="about-card">
+          <span class="about-number">02</span>
+          <h3>체계적인 평가</h3>
+          <p>다양한 평가 영역과 난이도를 통해 응시자의 역량을 확인합니다.</p>
+        </article>
 
-    <!-- Introduction -->
-    <section class="about-section" id="about">
-
-      <div class="container">
-
-        <div class="section-heading">
-          <span class="eyebrow">ABOUT IEUM CODINGTEST</span>
-          <h2>코딩을 얼마나 잘하는지,<br>직접 확인해 보세요.</h2>
-          <p>
-            IEUM CodingTest는 코딩에 대한 이해도와 실제 문제 해결 능력을
-            종합적으로 평가하는 자체 코딩 역량 평가 시스템입니다.
-          </p>
-        </div>
-
-
-        <div class="about-grid">
-
-          <article class="about-card">
-            <div class="about-icon">01</div>
-            <h3>실제 역량 평가</h3>
-            <p>
-              단순 암기가 아닌 코드 이해, 작성, 분석 및 문제 해결 능력을 평가합니다.
-            </p>
-          </article>
-
-          <article class="about-card">
-            <div class="about-icon">02</div>
-            <h3>체계적인 평가</h3>
-            <p>
-              다양한 평가 영역과 난이도를 통해 응시자의 역량을 확인합니다.
-            </p>
-          </article>
-
-          <article class="about-card">
-            <div class="about-icon">03</div>
-            <h3>인증서 발급</h3>
-            <p>
-              평가 결과에 따라 IEUM 자체 인증서를 발급하는 것을 목표로 합니다.
-            </p>
-          </article>
-
-        </div>
-
+        <article class="about-card">
+          <span class="about-number">03</span>
+          <h3>인증서 발급</h3>
+          <p>평가 결과에 따라 IEUM 자체 인증서를 발급하는 것을 목표로 합니다.</p>
+        </article>
       </div>
 
-    </section>
+    </div>
+  </section>
 
 
-    <!-- Categories -->
-    <section class="categories-section" id="categories">
+  <!-- Categories -->
+  <section class="categories-section" id="categories">
+    <div class="landing-container">
 
-      <div class="container">
-
-        <div class="section-heading">
-          <span class="eyebrow">ASSESSMENT CATEGORIES</span>
-          <h2>다섯 가지 평가 영역</h2>
-          <p>
-            코딩에 필요한 다양한 능력을 균형 있게 평가합니다.
-          </p>
-        </div>
-
-
-        <div class="category-grid">
-
-          <article class="category-card">
-            <span class="category-number">01</span>
-            <h3>정확한 코드 선택</h3>
-            <p>
-              상황에 맞는 올바른 코드를 선택하고 코드의 의미를 이해합니다.
-            </p>
-          </article>
-
-          <article class="category-card">
-            <span class="category-number">02</span>
-            <h3>실제 짧은 코드 작성</h3>
-            <p>
-              주어진 요구사항에 맞게 직접 코드를 작성하는 능력을 평가합니다.
-            </p>
-          </article>
-
-          <article class="category-card">
-            <span class="category-number">03</span>
-            <h3>콘솔 보기 능력</h3>
-            <p>
-              콘솔 출력과 오류 메시지를 읽고 상황을 파악합니다.
-            </p>
-          </article>
-
-          <article class="category-card">
-            <span class="category-number">04</span>
-            <h3>프로젝트 기획력</h3>
-            <p>
-              아이디어를 구체적인 프로젝트 구조와 기능으로 설계합니다.
-            </p>
-          </article>
-
-          <article class="category-card">
-            <span class="category-number">05</span>
-            <h3>테스트해서 버그 찾기</h3>
-            <p>
-              코드를 테스트하고 문제점을 찾아 해결 방향을 파악합니다.
-            </p>
-          </article>
-
-        </div>
-
+      <div class="landing-section-heading">
+        <span class="landing-eyebrow">ASSESSMENT CATEGORIES</span>
+        <h2>다섯 가지 평가 영역</h2>
+        <p>코딩에 필요한 다양한 능력을 균형 있게 평가합니다.</p>
       </div>
 
-    </section>
+      <div class="category-grid">
+        <article class="category-card">
+          <span>01</span>
+          <h3>정확한 코드 선택</h3>
+          <p>상황에 맞는 올바른 코드를 선택하고 코드의 의미를 이해합니다.</p>
+        </article>
+
+        <article class="category-card">
+          <span>02</span>
+          <h3>실제 짧은 코드 작성</h3>
+          <p>주어진 요구사항에 맞게 직접 코드를 작성하는 능력을 평가합니다.</p>
+        </article>
+
+        <article class="category-card">
+          <span>03</span>
+          <h3>콘솔 보기 능력</h3>
+          <p>콘솔 출력과 오류 메시지를 읽고 상황을 파악합니다.</p>
+        </article>
+
+        <article class="category-card">
+          <span>04</span>
+          <h3>프로젝트 기획력</h3>
+          <p>아이디어를 구체적인 프로젝트 구조와 기능으로 설계합니다.</p>
+        </article>
+
+        <article class="category-card">
+          <span>05</span>
+          <h3>테스트해서 버그 찾기</h3>
+          <p>코드를 테스트하고 문제점을 찾아 해결 방향을 파악합니다.</p>
+        </article>
+      </div>
+
+    </div>
+  </section>
 
 
-    <!-- Non-developer Exam -->
-    <section class="exams-section" id="exams">
+  <!-- Non-developer -->
+  <section class="exams-section" id="exams">
+    <div class="landing-container">
 
-      <div class="container">
+      <div class="landing-section-heading">
+        <span class="landing-eyebrow">FOR EVERYONE</span>
+        <h2>비개발자용 시험</h2>
+        <p>코딩을 처음 접하거나 개발자가 아닌 사람도 도전할 수 있습니다.</p>
+      </div>
 
-        <div class="section-heading">
-          <span class="eyebrow">FOR EVERYONE</span>
-          <h2>비개발자용 시험</h2>
+      <article class="exam-feature">
+        <div class="exam-feature-content">
+          <span class="exam-label">NON-DEVELOPER</span>
+          <h3>비개발자용 코딩 1급</h3>
+
           <p>
-            코딩을 처음 접하거나 개발자가 아닌 사람도 도전할 수 있습니다.
+            코딩의 기본 개념부터 코드 이해와 간단한 문제 해결까지,
+            비개발자의 코딩 역량을 평가합니다.
           </p>
+
+          <div class="exam-info">
+            <span>100문항</span>
+            <span>100점 만점</span>
+            <span>80점 이상 합격</span>
+          </div>
+
+          <a href="test/" class="landing-button landing-button-white">
+            비개발자용 시험 가기 →
+          </a>
         </div>
 
+        <div class="exam-grade">
+          <span>GRADE</span>
+          <strong>1</strong>
+          <small>NON-DEVELOPER</small>
+        </div>
+      </article>
 
-        <article class="exam-feature-card">
+    </div>
+  </section>
 
-          <div class="exam-feature-content">
 
-            <span class="exam-type-label">NON-DEVELOPER</span>
+  <!-- Developer -->
+  <section class="developer-section" id="developer">
+    <div class="landing-container">
 
-            <h3>비개발자용 코딩 1급</h3>
+      <div class="landing-section-heading">
+        <span class="landing-eyebrow">FOR DEVELOPERS</span>
+        <h2>개발자용 시험</h2>
+        <p>
+          실제 개발 역량을 평가하고 IEUM의 개발자 인증에 도전해 보세요.
+        </p>
+      </div>
 
-            <p>
-              코딩의 기본 개념부터 코드 이해와 간단한 문제 해결까지,
-              비개발자의 코딩 역량을 평가합니다.
-            </p>
+      <div class="developer-grid">
 
-            <div class="exam-feature-info">
-              <span>100문항</span>
-              <span>100점 만점</span>
-              <span>80점 이상 합격</span>
-            </div>
+        <article class="developer-card">
+          <span class="developer-level">LEVEL 01</span>
+          <h3>개발자 1급</h3>
+          <p>
+            프로그래밍 기초부터 실전 코드 작성까지,
+            개발자의 기본 역량을 평가합니다.
+          </p>
+          <a href="test/1/" class="landing-button landing-button-outline">
+            시험 정보 보기 →
+          </a>
+        </article>
 
-            <a href="test/" class="button primary">
-              비개발자용 시험 가기 →
-            </a>
+        <article class="developer-card">
+          <span class="developer-level">LEVEL 02</span>
+          <h3>개발자 2급</h3>
+          <p>
+            다양한 개발 문제 해결 능력과 프로젝트 구현 역량을 평가합니다.
+          </p>
+          <a href="test/2/" class="landing-button landing-button-outline">
+            시험 정보 보기 →
+          </a>
+        </article>
 
-          </div>
-
-          <div class="exam-feature-visual">
-            <div class="exam-grade-circle">
-              <span>GRADE</span>
-              <strong>1</strong>
-              <span>NON-DEVELOPER</span>
-            </div>
-          </div>
-
+        <article class="developer-card">
+          <span class="developer-level">LEVEL 03</span>
+          <h3>개발자 3급</h3>
+          <p>
+            복잡한 시스템 설계와 고급 개발 역량을 종합적으로 평가합니다.
+          </p>
+          <a href="test/3/" class="landing-button landing-button-outline">
+            시험 정보 보기 →
+          </a>
         </article>
 
       </div>
 
-    </section>
+      <p class="developer-notice">
+        개발자용 시험은 현재 준비 중이며, 추후 제공될 예정입니다.
+      </p>
+
+    </div>
+  </section>
 
 
-    <!-- Developer Certification -->
-    <section class="developer-section" id="developer">
+  <!-- Process -->
+  <section class="process-section" id="process">
+    <div class="landing-container">
 
-      <div class="container">
-
-        <div class="section-heading">
-          <span class="eyebrow">FOR DEVELOPERS</span>
-          <h2>개발자용 시험</h2>
-          <p>
-            실제 개발 역량을 평가하고 IEUM의 개발자 인증에 도전해 보세요.
-          </p>
-        </div>
-
-
-        <div class="developer-grid">
-
-          <!-- Level 1 -->
-          <article class="developer-card">
-
-            <span class="developer-level">LEVEL 01</span>
-
-            <h3>개발자 1급</h3>
-
-            <p>
-              프로그래밍 기초부터 실전 코드 작성까지,
-              개발자의 기본 역량을 평가합니다.
-            </p>
-
-            <a href="test/1/" class="button secondary">
-              시험 정보 보기 →
-            </a>
-
-          </article>
-
-
-          <!-- Level 2 -->
-          <article class="developer-card">
-
-            <span class="developer-level">LEVEL 02</span>
-
-            <h3>개발자 2급</h3>
-
-            <p>
-              다양한 개발 문제 해결 능력과
-              프로젝트 구현 역량을 평가합니다.
-            </p>
-
-            <a href="test/2/" class="button secondary">
-              시험 정보 보기 →
-            </a>
-
-          </article>
-
-
-          <!-- Level 3 -->
-          <article class="developer-card">
-
-            <span class="developer-level">LEVEL 03</span>
-
-            <h3>개발자 3급</h3>
-
-            <p>
-              복잡한 시스템 설계와 고급 개발 역량을
-              종합적으로 평가합니다.
-            </p>
-
-            <a href="test/3/" class="button secondary">
-              시험 정보 보기 →
-            </a>
-
-          </article>
-
-        </div>
-
-        <p class="developer-notice">
-          개발자용 시험은 현재 준비 중이며, 추후 제공될 예정입니다.
-        </p>
-
+      <div class="landing-section-heading">
+        <span class="landing-eyebrow">HOW IT WORKS</span>
+        <h2>시험은 이렇게 진행됩니다.</h2>
+        <p>간단한 절차를 통해 코딩 역량을 확인할 수 있습니다.</p>
       </div>
 
-    </section>
+      <div class="process-grid">
+        <article class="process-card">
+          <span>01</span>
+          <h3>시험 선택</h3>
+          <p>자신에게 맞는 시험을 선택합니다.</p>
+        </article>
 
+        <article class="process-card">
+          <span>02</span>
+          <h3>응시자 등록</h3>
+          <p>기본 정보를 입력하고 응시를 준비합니다.</p>
+        </article>
 
-    <!-- Process -->
-    <section class="process-section" id="process">
+        <article class="process-card">
+          <span>03</span>
+          <h3>시험 응시</h3>
+          <p>주어진 문제를 풀고 답안을 제출합니다.</p>
+        </article>
 
-      <div class="container">
-
-        <div class="section-heading">
-          <span class="eyebrow">HOW IT WORKS</span>
-          <h2>시험은 이렇게 진행됩니다.</h2>
-          <p>
-            간단한 절차를 통해 코딩 역량을 확인할 수 있습니다.
-          </p>
-        </div>
-
-
-        <div class="process-grid">
-
-          <article class="process-item">
-            <span class="process-number">01</span>
-            <h3>시험 선택</h3>
-            <p>자신에게 맞는 시험을 선택합니다.</p>
-          </article>
-
-          <article class="process-item">
-            <span class="process-number">02</span>
-            <h3>응시자 등록</h3>
-            <p>기본 정보를 입력하고 응시를 준비합니다.</p>
-          </article>
-
-          <article class="process-item">
-            <span class="process-number">03</span>
-            <h3>시험 응시</h3>
-            <p>주어진 문제를 풀고 답안을 제출합니다.</p>
-          </article>
-
-          <article class="process-item">
-            <span class="process-number">04</span>
-            <h3>결과 확인</h3>
-            <p>점수와 평가 결과를 확인합니다.</p>
-          </article>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- CTA -->
-    <section class="cta-section">
-
-      <div class="container cta-container">
-
-        <span class="eyebrow">YOUR CHALLENGE STARTS HERE</span>
-
-        <h2>
-          지금, 당신의 코딩 역량에<br>
-          도전해 보세요.
-        </h2>
-
-        <p>
-          작은 도전이 새로운 가능성을 만듭니다.
-        </p>
-
-        <a href="test/" class="button cta-button">
-          시험 응시하기 →
-        </a>
-
-      </div>
-
-    </section>
-
-  </main>
-
-
-  <!-- Footer -->
-  <footer class="site-footer">
-
-    <div class="container footer-inner">
-
-      <div class="footer-brand">
-        <a href="index.html" class="logo">
-          <span class="logo-mark">IEUM</span>
-          <span class="logo-text">CodingTest</span>
-        </a>
-
-        <p>코딩 역량을 평가하고 증명하는 곳.</p>
-      </div>
-
-
-      <div class="footer-links">
-        <a href="#about">서비스 소개</a>
-        <a href="#categories">평가 영역</a>
-        <a href="#exams">시험 안내</a>
-        <a href="#developer">개발자용 시험</a>
-      </div>
-
-
-      <div class="footer-bottom">
-        <p>
-          © 2026 IEUM. All rights reserved.
-        </p>
-
-        <p>
-          IEUM CodingTest는 IEUM 자체 운영 민간 평가 시스템입니다.
-          국가공인 자격 또는 국가기술자격이 아닙니다.
-        </p>
+        <article class="process-card">
+          <span>04</span>
+          <h3>결과 확인</h3>
+          <p>점수와 평가 결과를 확인합니다.</p>
+        </article>
       </div>
 
     </div>
+  </section>
 
-  </footer>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="landing-container">
+      <span class="landing-eyebrow">YOUR CHALLENGE STARTS HERE</span>
+      <h2>지금, 당신의 코딩 역량에<br>도전해 보세요.</h2>
+      <p>작은 도전이 새로운 가능성을 만듭니다.</p>
+      <a href="test/" class="landing-button landing-button-white">
+        시험 응시하기 →
+      </a>
+    </div>
+  </section>
+
+</main>
+
+
+<footer class="site-footer">
+  <div class="landing-container">
+
+    <div class="footer-top">
+      <a href="index.html" class="landing-logo footer-logo">
+        <span>IEUM</span>
+        <strong>CodingTest</strong>
+      </a>
+
+      <p>코딩 역량을 평가하고 증명하는 곳.</p>
+    </div>
+
+    <div class="footer-links">
+      <a href="#about">서비스 소개</a>
+      <a href="#categories">평가 영역</a>
+      <a href="#exams">시험 안내</a>
+      <a href="#developer">개발자용 시험</a>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 IEUM. All rights reserved.</p>
+      <p>
+        IEUM CodingTest는 IEUM 자체 운영 민간 평가 시스템입니다.
+        국가공인 자격 또는 국가기술자격이 아닙니다.
+      </p>
+    </div>
+
+  </div>
+</footer>
 
 </body>
 </html>
