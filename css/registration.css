@@ -1,273 +1,400 @@
+
+/* =====================================
+   IEUM CodingTest
+   Non-developer Level 1 Registration
+===================================== */
+
 .registration-page {
   max-width: 760px;
   padding-top: 65px;
   padding-bottom: 90px;
 }
 
-.registration-heading {
+/* Page heading */
+
+.page-heading {
   text-align: center;
   margin-bottom: 38px;
 }
 
-.registration-heading h1 {
+.page-heading h1 {
+  margin-top: 12px;
   font-size: 32px;
   letter-spacing: -1.5px;
-  margin-top: 12px;
 }
 
-.registration-heading p {
-  font-size: 13px;
-  color: var(--text-secondary);
+.page-heading p {
   margin-top: 9px;
+  color: var(--text-secondary);
+  font-size: 13px;
 }
+
+/* Exam summary */
 
 .exam-summary {
   padding: 23px;
+  border: 1px solid #e8d9f5;
   border-radius: 16px;
   background: var(--primary-soft);
-  border: 1px solid #e8d9f5;
+}
+
+.exam-summary-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 15px;
 }
 
-.summary-label {
+.exam-label {
   color: var(--primary);
   font-size: 9px;
-  letter-spacing: 1.5px;
   font-weight: 800;
+  letter-spacing: 1.5px;
 }
 
-.exam-summary h2 {
-  font-size: 18px;
-  margin-top: 5px;
-}
-
-.exam-summary p {
-  color: var(--text-secondary);
-  font-size: 11px;
-  margin-top: 4px;
-}
-
-.level-badge,
-.coming-badge {
-  color: var(--primary);
-  background: #eadcf7;
-  border-radius: 8px;
+.status-badge {
+  flex-shrink: 0;
   padding: 7px 11px;
+  border-radius: 8px;
+  background: #eadcf7;
+  color: var(--primary);
   font-size: 10px;
   font-weight: 800;
-  white-space: nowrap;
 }
 
-.registration-form {
-  margin-top: 25px;
-  border: 1px solid var(--border);
-  border-radius: 17px;
-  padding: 30px;
+.exam-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 22px;
 }
 
-.form-section {
-  padding-bottom: 30px;
-  margin-bottom: 27px;
-  border-bottom: 1px solid var(--border);
-}
-
-.form-section-heading {
+.summary-item {
   display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-bottom: 22px;
+  flex-direction: column;
+  gap: 6px;
 }
 
-.form-section-heading h2 {
-  font-size: 16px;
-}
-
-.form-section-heading span {
+.summary-label {
   color: var(--text-muted);
   font-size: 10px;
 }
 
-.form-section-heading i,
-.field label i {
-  color: var(--danger);
-  font-style: normal;
+.summary-item strong {
+  color: var(--text);
+  font-size: 15px;
 }
 
-.form-grid {
+.exam-summary-description {
+  margin-top: 18px;
+  padding-top: 15px;
+  border-top: 1px solid #e8d9f5;
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* Registration card */
+
+.registration-card {
+  margin-top: 25px;
+  padding: 30px;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  background: var(--surface, #fff);
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 22px;
+}
+
+.section-number {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  flex-shrink: 0;
+  border-radius: 9px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 800;
 }
 
-.field {
+.section-heading h2 {
+  font-size: 16px;
+}
+
+/* Form */
+
+.registration-form {
+  display: grid;
+  gap: 21px;
+}
+
+.form-group {
   display: flex;
   flex-direction: column;
   gap: 8px;
 }
 
-.field.full {
-  grid-column: 1 / -1;
-}
-
-.field label {
+.form-group label {
   font-size: 12px;
   font-weight: 700;
 }
 
-.field input,
-.field textarea {
+.required {
+  color: var(--danger);
+  font-style: normal;
+}
+
+.optional {
+  margin-left: 4px;
+  color: var(--text-muted);
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.form-group input:not([type="file"]),
+.form-group textarea {
   width: 100%;
   padding: 13px 14px;
   border: 1px solid var(--border);
-  background: #fff;
   border-radius: 9px;
   outline: none;
+  background: #fff;
+  color: var(--text);
+  font: inherit;
   font-size: 12px;
-  resize: vertical;
-  transition: .2s;
+  transition: .2s ease;
 }
 
-.field input:focus,
-.field textarea:focus {
+.form-group input:focus,
+.form-group textarea:focus {
   border-color: var(--primary);
-  box-shadow: 0 0 0 3px rgba(83,17,140,.07);
+  box-shadow: 0 0 0 3px rgba(83, 17, 140, .07);
 }
 
-.field input::placeholder,
-.field textarea::placeholder {
+.form-group input::placeholder,
+.form-group textarea::placeholder {
   color: #b0aab5;
 }
 
-.upload-area {
+.form-group textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.field-description {
+  color: var(--text-muted);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* Profile upload */
+
+.profile-upload {
   position: relative;
-  border: 1px dashed #cfc2da;
-  background: var(--primary-soft);
-  border-radius: 12px;
-  padding: 30px 15px;
-  text-align: center;
-}
-
-.upload-placeholder {
-  pointer-events: none;
-}
-
-.upload-icon {
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  background: white;
-  border-radius: 50%;
-  color: var(--primary);
-  font-size: 25px;
-  margin: 0 auto 12px;
-}
-
-.upload-placeholder strong {
-  font-size: 12px;
-}
-
-.upload-placeholder p {
-  color: var(--text-muted);
-  font-size: 10px;
-  margin-top: 6px;
-}
-
-.upload-area input {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  cursor: pointer;
-}
-
-.field-help {
-  font-size: 10px;
-  color: var(--text-muted);
-  margin-top: 8px;
-}
-
-.notice-panel {
-  background: var(--surface);
-  border-radius: 12px;
-  padding: 20px;
-  margin-bottom: 24px;
-}
-
-.notice-panel strong {
-  font-size: 12px;
-}
-
-.notice-panel ul {
-  margin-top: 10px;
-  padding-left: 17px;
-}
-
-.notice-panel li {
-  font-size: 11px;
-  color: var(--text-secondary);
-  line-height: 2;
-}
-
-.consent-area {
-  display: grid;
-  gap: 13px;
-  margin-bottom: 25px;
-}
-
-.consent-row {
   display: flex;
   align-items: center;
-  gap: 9px;
+  gap: 20px;
+  min-height: 120px;
+  padding: 20px;
+  border: 1px dashed #cfc2da;
+  border-radius: 12px;
+  background: var(--primary-soft);
+}
+
+.profile-preview {
+  display: grid;
+  place-items: center;
+  width: 75px;
+  height: 75px;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--primary);
+  font-size: 25px;
+}
+
+.profile-preview img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.profile-upload-content {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.profile-upload-content strong {
+  font-size: 12px;
+}
+
+.profile-upload-content p {
+  color: var(--text-muted);
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.upload-button {
+  align-self: flex-start;
+}
+
+/* Divider */
+
+.form-divider {
+  height: 1px;
+  margin: 7px 0;
+  border: 0;
+  background: var(--border);
+}
+
+/* Exam guide */
+
+.exam-guide {
+  display: grid;
+  gap: 14px;
+  padding: 20px;
+  margin-top: 25px;
+  border-radius: 12px;
+  background: var(--surface, #f8f7fa);
+}
+
+.guide-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.guide-icon {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background: var(--primary-soft);
+  color: var(--primary);
+  font-size: 13px;
+}
+
+.guide-item strong {
+  display: block;
+  margin-bottom: 4px;
   font-size: 11px;
+}
+
+.guide-item p {
   color: var(--text-secondary);
+  font-size: 10px;
+  line-height: 1.7;
+}
+
+/* Consent */
+
+.consent-list {
+  display: grid;
+  gap: 13px;
+  margin-top: 25px;
+}
+
+.consent-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.6;
   cursor: pointer;
 }
 
-.consent-row input {
-  accent-color: var(--primary);
+.consent-item input {
   width: 15px;
   height: 15px;
+  flex-shrink: 0;
+  margin-top: 1px;
+  accent-color: var(--primary);
+}
+
+/* Notice */
+
+.registration-notice {
+  padding: 17px;
+  margin-top: 22px;
+  border-radius: 11px;
+  background: var(--surface, #f8f7fa);
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+/* Actions */
+
+.registration-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.registration-actions .button {
+  flex: 1;
 }
 
 .submit-button {
   width: 100%;
-  border: 0;
 }
 
-.form-footnote {
+.form-footer-notice {
+  margin-top: 16px;
   color: var(--text-muted);
-  text-align: center;
   font-size: 10px;
-  margin-top: 17px;
+  line-height: 1.7;
+  text-align: center;
 }
+
+/* Responsive */
 
 @media (max-width: 600px) {
   .registration-page {
     padding-top: 40px;
+    padding-bottom: 60px;
   }
 
-  .registration-form {
+  .page-heading h1 {
+    font-size: 26px;
+  }
+
+  .registration-card {
     padding: 20px;
   }
 
-  .form-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .field.full {
-    grid-column: auto;
-  }
-
   .exam-summary {
-    align-items: flex-start;
+    padding: 18px;
   }
 
-  .registration-heading h1 {
-    font-size: 26px;
+  .exam-summary-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .profile-upload {
+    align-items: flex-start;
+    gap: 13px;
+    padding: 15px;
+  }
+
+  .profile-preview {
+    width: 60px;
+    height: 60px;
+  }
+
+  .registration-actions {
+    flex-direction: column;
   }
 }
