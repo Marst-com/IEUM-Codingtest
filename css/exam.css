@@ -1,0 +1,32 @@
+/* Phase 1 - Exam UI */
+.exam-page {
+  width: min(1000px, calc(100% - 36px));
+  margin: auto;
+  padding: 40px 0;
+}
+
+.exam-panel {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+}
+
+.exam-question {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.7;
+}
+
+.exam-progress {
+  height: 7px;
+  background: var(--surface);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.exam-progress > div {
+  height: 100%;
+  width: 0;
+  background: var(--primary);
+}
