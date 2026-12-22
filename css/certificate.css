@@ -1,27 +1,300 @@
-/* Phase 1 - Certificate UI */
-.certificate {
-  width: min(850px, 100%);
+.certificate-page {
+  width: min(900px, calc(100% - 36px));
   margin: auto;
-  padding: 55px;
+  padding: 50px 0 75px;
+}
+
+.certificate-page-heading {
   text-align: center;
-  border: 8px double var(--primary);
-  background: white;
+  margin-bottom: 30px;
+}
+
+.certificate-page-heading h1 {
+  font-size: 29px;
+  margin-top: 10px;
+}
+
+.certificate-page-heading p {
+  color: var(--text-secondary);
+  font-size: 12px;
+  margin-top: 7px;
+}
+
+.certificate {
+  position: relative;
+  overflow: hidden;
+  padding: 13px;
+  background: #fff;
+  border: 1px solid #d9c7e9;
+  box-shadow: 0 15px 45px rgba(40, 20, 60, .09);
+}
+
+.certificate-inner {
+  position: relative;
+  z-index: 1;
+  min-height: 690px;
+  padding: 42px 50px;
+  border: 2px solid var(--primary);
+  text-align: center;
+  background:
+    radial-gradient(circle at 50% 45%, rgba(83,17,140,.035), transparent 50%);
+}
+
+.certificate-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--primary);
+  font-size: 18px;
+  font-weight: 850;
+  letter-spacing: 2px;
+}
+
+.certificate-overline {
+  display: block;
+  margin-top: 38px;
+  color: var(--text-secondary);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
 }
 
 .certificate-title {
   color: var(--primary);
-  font-size: 34px;
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 7vw, 58px);
   letter-spacing: 5px;
+  margin-top: 12px;
 }
 
-.certificate-name {
-  font-size: 30px;
+.certificate-subtitle {
+  color: var(--text-secondary);
+  font-size: 13px;
+  letter-spacing: 4px;
+  margin-top: 4px;
+}
+
+.certificate-divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin: 23px 0;
+  color: var(--primary);
+}
+
+.certificate-divider span:not(:nth-child(2)) {
+  width: 70px;
+  height: 1px;
+  background: #d7c4e8;
+}
+
+.certificate-description {
+  color: var(--text-secondary);
+  font-size: 11px;
+  line-height: 2;
+}
+
+.certificate-person {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin: 28px auto;
+  text-align: left;
+}
+
+.certificate-photo {
+  width: 75px;
+  height: 90px;
+  display: grid;
+  place-items: center;
+  background: var(--primary-light);
+  border: 1px solid #dfcdea;
+  color: var(--primary);
+  font-size: 9px;
   font-weight: 800;
-  margin: 30px 0;
+}
+
+.certificate-person-info {
+  display: grid;
+  gap: 5px;
+}
+
+.certificate-person-info span,
+.certificate-grade span,
+.certificate-score span,
+.certificate-footer span {
+  color: var(--text-muted);
+  font-size: 8px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.certificate-person-info strong {
+  font-size: 22px;
+}
+
+.certificate-person-info small {
+  color: var(--text-secondary);
+  font-size: 10px;
+}
+
+.certificate-grade {
+  display: grid;
+  gap: 7px;
+  margin-top: 22px;
+}
+
+.certificate-grade strong {
+  color: var(--primary);
+  font-size: 17px;
 }
 
 .certificate-score {
-  font-size: 42px;
+  display: grid;
+  gap: 5px;
+  margin-top: 18px;
+}
+
+.certificate-score strong {
   color: var(--primary);
+  font-size: 34px;
+}
+
+.certificate-score small {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.certificate-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 35px;
+  padding-top: 19px;
+  border-top: 1px solid #e7dced;
+}
+
+.certificate-footer > div:not(.certificate-stamp) {
+  display: grid;
+  gap: 5px;
+  text-align: left;
+}
+
+.certificate-footer > div:last-child {
+  text-align: right;
+}
+
+.certificate-footer strong {
+  font-size: 9px;
+}
+
+.certificate-stamp {
+  width: 57px;
+  height: 57px;
+  display: grid;
+  place-items: center;
+  border: 2px solid rgba(83,17,140,.5);
+  border-radius: 50%;
+  color: var(--primary);
+  font-size: 9px;
+  line-height: 1.4;
   font-weight: 800;
+  transform: rotate(-10deg);
+}
+
+.certificate-signature {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin-top: 20px;
+}
+
+.certificate-signature strong {
+  color: var(--primary);
+  font-size: 15px;
+}
+
+.certificate-signature span {
+  color: var(--text-muted);
+  font-size: 9px;
+}
+
+.certificate-decoration {
+  position: absolute;
+  width: 180px;
+  height: 180px;
+  border: 1px solid rgba(83,17,140,.08);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.decoration-top {
+  top: -110px;
+  right: -80px;
+}
+
+.decoration-bottom {
+  bottom: -110px;
+  left: -80px;
+}
+
+.certificate-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.certificate-actions button:disabled {
+  opacity: .55;
+  cursor: not-allowed;
+}
+
+.certificate-notice {
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 10px;
+  line-height: 1.8;
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .certificate-inner {
+    padding: 30px 16px;
+    min-height: auto;
+  }
+
+  .certificate-overline {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .certificate-title {
+    letter-spacing: 2px;
+  }
+
+  .certificate-description {
+    font-size: 10px;
+  }
+
+  .certificate-footer {
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+
+  .certificate-footer > div {
+    max-width: 45%;
+  }
+
+  .certificate-actions {
+    flex-direction: column;
+  }
+
+  .certificate-actions button {
+    width: 100%;
+  }
 }
