@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>응시자 등록 — IEUM CodingTest</title>
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/registration.css">
+</head>
+<body>
+  <header class="header">
+    <a href="../" class="brand">
+      <span class="brand-logo">I</span>
+      <span>IEUM <b>CodingTest</b></span>
+    </a>
+    <a href="../" class="text-link">← 홈으로</a>
+  </header>
+
+  <main class="registration-page container">
+    <div class="registration-heading">
+      <span class="eyebrow">IEUM CERTIFICATION</span>
+      <h1>시험 응시자 등록</h1>
+      <p>시험에 응시하기 전 본인 정보를 입력해 주세요.</p>
+    </div>
+
+    <div class="exam-summary">
+      <div>
+        <span class="summary-label">EXAMINATION</span>
+        <h2>비개발자용 코딩 1급</h2>
+        <p>IEUM Coding Competency Certification</p>
+      </div>
+      <span class="level-badge">LEVEL 1</span>
+    </div>
+
+    <form class="registration-form">
+      <div class="form-section">
+        <div class="form-section-heading">
+          <h2>기본 정보</h2>
+          <span>필수 항목 <i>*</i></span>
+        </div>
+
+        <div class="form-grid">
+          <div class="field">
+            <label for="name">이름 <i>*</i></label>
+            <input id="name" type="text" placeholder="실명을 입력해 주세요">
+          </div>
+
+          <div class="field">
+            <label for="age">나이 <i>*</i></label>
+            <input id="age" type="number" min="1" max="120" placeholder="나이">
+          </div>
+
+          <div class="field full">
+            <label for="affiliation">소속</label>
+            <input id="affiliation" type="text" placeholder="학교, 회사, 기관 또는 개인">
+          </div>
+        </div>
+      </div>
+
+      <div class="form-section">
+        <div class="form-section-heading">
+          <h2>프로필 사진</h2>
+          <span>선택 항목</span>
+        </div>
+
+        <div class="upload-area">
+          <div class="upload-placeholder">
+            <span class="upload-icon">＋</span>
+            <strong>프로필 사진을 선택해 주세요</strong>
+            <p>PNG, JPG 형식 · 최대 5MB</p>
+          </div>
+          <input type="file" accept="image/png,image/jpeg" aria-label="프로필 사진 업로드">
+        </div>
+        <p class="field-help">사진은 합격 인증서에 표시될 수 있습니다.</p>
+      </div>
+
+      <div class="form-section">
+        <div class="form-section-heading">
+          <h2>추가 정보</h2>
+          <span>선택 항목</span>
+        </div>
+
+        <div class="field">
+          <label for="introduction">자기소개</label>
+          <textarea id="introduction" rows="4" placeholder="간단한 자기소개를 입력해 주세요."></textarea>
+        </div>
+      </div>
+
+      <div class="notice-panel">
+        <strong>시험 안내</strong>
+        <ul>
+          <li>총 5개 영역, 100문제가 출제됩니다.</li>
+          <li>각 문제는 1점이며 총점은 100점입니다.</li>
+          <li>80점 이상 획득하면 합격입니다.</li>
+          <li>입력한 정보는 인증서 발급에 사용될 수 있습니다.</li>
+        </ul>
+      </div>
+
+      <div class="consent-area">
+        <label class="consent-row">
+          <input type="checkbox">
+          <span>응시 정보 수집 및 이용 안내를 확인했습니다.</span>
+        </label>
+        <label class="consent-row">
+          <input type="checkbox">
+          <span>인증서에 입력한 정보가 표시될 수 있음을 확인했습니다.</span>
+        </label>
+      </div>
+
+      <button type="button" class="button primary submit-button">
+        등록하고 시험 안내 보기 →
+      </button>
+
+      <p class="form-footnote">현재 화면은 UI 시안이며 실제 등록 및 시험 기능은 추후 구현됩니다.</p>
+    </form>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>IEUM CodingTest</span>
+      <p>© IEUM. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
