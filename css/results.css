@@ -1,0 +1,26 @@
+/* Phase 1 - Results UI */
+.results-page {
+  max-width: 850px;
+  margin: auto;
+  padding: 60px 20px;
+}
+
+.result-score {
+  text-align: center;
+  padding: 40px;
+  background: var(--primary-soft);
+  border-radius: var(--radius-lg);
+}
+
+.result-score strong {
+  font-size: 58px;
+  color: var(--primary);
+}
+
+.result-category {
+  display: flex;
+  justify-content: space-between;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+}
