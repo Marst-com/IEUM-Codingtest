@@ -493,6 +493,28 @@
   line-height: 1.7;
 }
 
+.consent-item {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 10px;
+  width: 100%;
+}
+
+.consent-item input[type="checkbox"] {
+  display: inline-block;
+  flex: 0 0 15px;
+  width: 15px;
+  height: 15px;
+  margin: 0;
+}
+
+.consent-item span {
+  display: inline;
+  flex: 1;
+  min-width: 0;
+}
+
 /* Responsive */
 
 @media (max-width: 700px) {
